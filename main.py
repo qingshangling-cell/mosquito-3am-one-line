@@ -14,7 +14,9 @@ LINE = (
 
 
 def main() -> None:
+    # Competition gate: UTF-8 text, 1-100 characters, one line only.
     assert 1 <= len(LINE) <= 100, len(LINE)
+    assert "\n" not in LINE and LINE.strip() == LINE
     output_path = "/output/entry.txt"
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:

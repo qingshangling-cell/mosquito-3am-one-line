@@ -5,11 +5,6 @@ Entry for the [make.fun](https://make.fun) bounty
 
 ![make.fun bounty](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46.svg)
 
-<!-- Before submitting, replace OWNER and REPO below with the GitHub
-     owner and repository name (no template placeholder may remain),
-     and set the GitHub About website to a make.fun page with the
-     topic `makefun`, as required by the bounty rules. -->
-
 ![rank](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/qingshangling-cell/mosquito-3am-one-line/rank.svg)
 ![reward](https://make.fun/badge/u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46/qingshangling-cell/mosquito-3am-one-line/reward.svg)
 
